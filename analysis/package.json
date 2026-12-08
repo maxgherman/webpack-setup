@@ -25,7 +25,7 @@
     "eslint": "10.5.0",
     "fastify": "5.12.5",
     "fastify-auto-push": "0.4.0",
-    "fastify-compress": "3.4.1",
+    "fastify-compress": "4.0.1",
     "lighthouse": "12.5.1",
     "pem": "1.14.4",
     "pino-pretty": "4.5.0",
